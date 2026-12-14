@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "merchant-normalizer"
+version = "0.1.0"
+description = "Turn raw card transaction descriptors into clean merchant names and spend categories with a small fine-tuned model."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []  # core (data, baseline, eval) is stdlib-only
+
+[project.optional-dependencies]
+mlx = ["mlx-lm>=0.22"]
+hf = ["transformers>=4.46", "torch>=2.3", "accelerate>=1.0", "huggingface_hub[cli]>=0.34"]
+claude = ["anthropic>=0.60"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+mnorm = "mnorm.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"

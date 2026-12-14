@@ -1,0 +1,193 @@
+{
+  "model": "mlx:Qwen2.5-1.5B-Instruct+lora",
+  "splits": {
+    "test_seen": {
+      "n": 854,
+      "merchant_exact": 0.9871194379391101,
+      "merchant_fuzzy": 0.9871194379391101,
+      "category_acc": 0.9894613583138173,
+      "category_macro_f1": 0.9884753430899906,
+      "both": 0.9871194379391101,
+      "valid_json": 1.0,
+      "latency_p50_ms": 617.1895204970497,
+      "latency_p95_ms": 1451.732332992833,
+      "cost_per_1k_usd": null,
+      "both_by_noise": {
+        "abbreviation": 0.9053,
+        "clean": 1.0,
+        "location": 0.9907,
+        "mixed_case": 0.981,
+        "no_spaces": 0.9872,
+        "phone": 0.9739,
+        "processor_prefix": 1.0,
+        "ref_code": 0.9914,
+        "store_number": 0.9882,
+        "truncated": 1.0,
+        "typo": 0.918
+      },
+      "top_category_confusions": [
+        {
+          "gold": "airlines",
+          "pred": "retail",
+          "count": 2
+        },
+        {
+          "gold": "retail",
+          "pred": "advertising",
+          "count": 2
+        },
+        {
+          "gold": "food_delivery",
+          "pred": "ride_hailing",
+          "count": 1
+        },
+        {
+          "gold": "lodging",
+          "pred": "fuel",
+          "count": 1
+        },
+        {
+          "gold": "telecom",
+          "pred": "government",
+          "count": 1
+        },
+        {
+          "gold": "telecom",
+          "pred": "airlines",
+          "count": 1
+        },
+        {
+          "gold": "utilities",
+          "pred": "government",
+          "count": 1
+        }
+      ]
+    },
+    "test_unseen": {
+      "n": 395,
+      "merchant_exact": 0.5417721518987342,
+      "merchant_fuzzy": 0.5822784810126582,
+      "category_acc": 0.7443037974683544,
+      "category_macro_f1": 0.6923423742532021,
+      "both": 0.5012658227848101,
+      "valid_json": 0.9898734177215189,
+      "latency_p50_ms": 624.5574580098037,
+      "latency_p95_ms": 1760.4332080081804,
+      "cost_per_1k_usd": null,
+      "both_by_noise": {
+        "abbreviation": 0.1892,
+        "clean": 0.4815,
+        "location": 0.4656,
+        "mixed_case": 0.5,
+        "no_spaces": 0.4242,
+        "phone": 0.439,
+        "processor_prefix": 0.6415,
+        "ref_code": 0.4853,
+        "store_number": 0.4758,
+        "truncated": 0.5526,
+        "typo": 0.2692
+      },
+      "top_category_confusions": [
+        {
+          "gold": "ecommerce",
+          "pred": "streaming_media",
+          "count": 12
+        },
+        {
+          "gold": "streaming_media",
+          "pred": "software_saas",
+          "count": 12
+        },
+        {
+          "gold": "utilities",
+          "pred": "retail",
+          "count": 8
+        },
+        {
+          "gold": "groceries",
+          "pred": "retail",
+          "count": 6
+        },
+        {
+          "gold": "retail",
+          "pred": "telecom",
+          "count": 6
+        },
+        {
+          "gold": "coffee",
+          "pred": "restaurants",
+          "count": 4
+        },
+        {
+          "gold": "airlines",
+          "pred": "transport",
+          "count": 4
+        },
+        {
+          "gold": "advertising",
+          "pred": "software_saas",
+          "count": 4
+        },
+        {
+          "gold": "coffee",
+          "pred": "retail",
+          "count": 3
+        },
+        {
+          "gold": "travel_booking",
+          "pred": "advertising",
+          "count": 3
+        }
+      ]
+    },
+    "hard_cases": {
+      "n": 35,
+      "merchant_exact": 0.8,
+      "merchant_fuzzy": 0.8,
+      "category_acc": 0.9142857142857143,
+      "category_macro_f1": 0.8666666666666666,
+      "both": 0.8,
+      "valid_json": 1.0,
+      "latency_p50_ms": 606.3122499908786,
+      "latency_p95_ms": 954.2774580040714,
+      "cost_per_1k_usd": null,
+      "both_by_noise": {
+        "hard:Google product disambiguation": 1.0,
+        "hard:acronym brand": 1.0,
+        "hard:booking site vs hotel": 1.0,
+        "hard:brand word shared by several merchants": 1.0,
+        "hard:government fee": 0.0,
+        "hard:heavy abbreviation": 1.0,
+        "hard:legacy brand name": 1.0,
+        "hard:legal name differs from brand": 1.0,
+        "hard:marketplace vs cloud": 0.0,
+        "hard:merchant hidden behind wallet": 1.0,
+        "hard:processor prefix": 0.5,
+        "hard:reference code noise": 1.0,
+        "hard:same brand, different category": 0.75,
+        "hard:store vs subscription": 0.0,
+        "hard:sub-brand": 1.0,
+        "hard:subscription vs marketplace": 1.0,
+        "hard:truncated subscription": 1.0,
+        "hard:vowel dropping": 1.0
+      },
+      "top_category_confusions": [
+        {
+          "gold": "ecommerce",
+          "pred": "streaming_media",
+          "count": 1
+        },
+        {
+          "gold": "streaming_media",
+          "pred": "software_saas",
+          "count": 1
+        },
+        {
+          "gold": "retail",
+          "pred": "software_saas",
+          "count": 1
+        }
+      ]
+    }
+  }
+}

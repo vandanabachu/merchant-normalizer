@@ -1,0 +1,243 @@
+{
+  "model": "mlx:Qwen2.5-0.5B-Instruct+lora",
+  "splits": {
+    "test_seen": {
+      "n": 854,
+      "merchant_exact": 0.9086651053864169,
+      "merchant_fuzzy": 0.9133489461358314,
+      "category_acc": 0.9156908665105387,
+      "category_macro_f1": 0.8554787342165701,
+      "both": 0.8875878220140515,
+      "valid_json": 0.9976580796252927,
+      "latency_p50_ms": 221.59093750087777,
+      "latency_p95_ms": 245.91941600374412,
+      "cost_per_1k_usd": null,
+      "both_by_noise": {
+        "abbreviation": 0.7053,
+        "clean": 0.8333,
+        "location": 0.8905,
+        "mixed_case": 0.8381,
+        "no_spaces": 0.9359,
+        "phone": 0.8609,
+        "processor_prefix": 0.9897,
+        "ref_code": 0.9,
+        "store_number": 0.8976,
+        "truncated": 0.9184,
+        "typo": 0.6393
+      },
+      "top_category_confusions": [
+        {
+          "gold": "utilities",
+          "pred": "fuel",
+          "count": 10
+        },
+        {
+          "gold": "transport",
+          "pred": "restaurants",
+          "count": 8
+        },
+        {
+          "gold": "ride_hailing",
+          "pred": "government",
+          "count": 7
+        },
+        {
+          "gold": "transport",
+          "pred": "government",
+          "count": 6
+        },
+        {
+          "gold": "telecom",
+          "pred": "airlines",
+          "count": 6
+        },
+        {
+          "gold": "utilities",
+          "pred": "airlines",
+          "count": 6
+        },
+        {
+          "gold": "fuel",
+          "pred": "airlines",
+          "count": 3
+        },
+        {
+          "gold": "utilities",
+          "pred": "government",
+          "count": 3
+        },
+        {
+          "gold": "government",
+          "pred": "software_saas",
+          "count": 3
+        },
+        {
+          "gold": "food_delivery",
+          "pred": "ride_hailing",
+          "count": 2
+        }
+      ]
+    },
+    "test_unseen": {
+      "n": 395,
+      "merchant_exact": 0.45569620253164556,
+      "merchant_fuzzy": 0.46329113924050636,
+      "category_acc": 0.40759493670886077,
+      "category_macro_f1": 0.36536942534921885,
+      "both": 0.27341772151898736,
+      "valid_json": 0.9772151898734177,
+      "latency_p50_ms": 217.6827079965733,
+      "latency_p95_ms": 256.91345799714327,
+      "cost_per_1k_usd": null,
+      "both_by_noise": {
+        "abbreviation": 0.027,
+        "clean": 0.2222,
+        "location": 0.2713,
+        "mixed_case": 0.2632,
+        "no_spaces": 0.303,
+        "phone": 0.3415,
+        "processor_prefix": 0.2075,
+        "ref_code": 0.2426,
+        "store_number": 0.2661,
+        "truncated": 0.2895,
+        "typo": 0.1923
+      },
+      "top_category_confusions": [
+        {
+          "gold": "cloud_infra",
+          "pred": "software_saas",
+          "count": 16
+        },
+        {
+          "gold": "groceries",
+          "pred": "restaurants",
+          "count": 13
+        },
+        {
+          "gold": "restaurants",
+          "pred": "coffee",
+          "count": 12
+        },
+        {
+          "gold": "travel_booking",
+          "pred": "streaming_media",
+          "count": 12
+        },
+        {
+          "gold": "streaming_media",
+          "pred": "software_saas",
+          "count": 12
+        },
+        {
+          "gold": "pharmacy_health",
+          "pred": "software_saas",
+          "count": 12
+        },
+        {
+          "gold": "ride_hailing",
+          "pred": "travel_booking",
+          "count": 9
+        },
+        {
+          "gold": "airlines",
+          "pred": "coffee",
+          "count": 9
+        },
+        {
+          "gold": "ecommerce",
+          "pred": "streaming_media",
+          "count": 9
+        },
+        {
+          "gold": "office_supplies",
+          "pred": "groceries",
+          "count": 9
+        }
+      ]
+    },
+    "hard_cases": {
+      "n": 35,
+      "merchant_exact": 0.6857142857142857,
+      "merchant_fuzzy": 0.6857142857142857,
+      "category_acc": 0.7142857142857143,
+      "category_macro_f1": 0.6593301435406699,
+      "both": 0.6571428571428571,
+      "valid_json": 1.0,
+      "latency_p50_ms": 219.48399998655077,
+      "latency_p95_ms": 256.84329199430067,
+      "cost_per_1k_usd": null,
+      "both_by_noise": {
+        "hard:Google product disambiguation": 1.0,
+        "hard:acronym brand": 1.0,
+        "hard:booking site vs hotel": 1.0,
+        "hard:brand word shared by several merchants": 1.0,
+        "hard:government fee": 0.0,
+        "hard:heavy abbreviation": 1.0,
+        "hard:legacy brand name": 1.0,
+        "hard:legal name differs from brand": 0.0,
+        "hard:marketplace vs cloud": 0.0,
+        "hard:merchant hidden behind wallet": 1.0,
+        "hard:processor prefix": 0.5,
+        "hard:reference code noise": 1.0,
+        "hard:same brand, different category": 0.5,
+        "hard:store vs subscription": 0.0,
+        "hard:sub-brand": 1.0,
+        "hard:subscription vs marketplace": 1.0,
+        "hard:truncated subscription": 1.0,
+        "hard:vowel dropping": 0.0
+      },
+      "top_category_confusions": [
+        {
+          "gold": "food_delivery",
+          "pred": "ride_hailing",
+          "count": 1
+        },
+        {
+          "gold": "ecommerce",
+          "pred": "streaming_media",
+          "count": 1
+        },
+        {
+          "gold": "cloud_infra",
+          "pred": "software_saas",
+          "count": 1
+        },
+        {
+          "gold": "telecom",
+          "pred": "airlines",
+          "count": 1
+        },
+        {
+          "gold": "utilities",
+          "pred": "airlines",
+          "count": 1
+        },
+        {
+          "gold": "streaming_media",
+          "pred": "software_saas",
+          "count": 1
+        },
+        {
+          "gold": "restaurants",
+          "pred": "streaming_media",
+          "count": 1
+        },
+        {
+          "gold": "ride_hailing",
+          "pred": "travel_booking",
+          "count": 1
+        },
+        {
+          "gold": "transport",
+          "pred": "government",
+          "count": 1
+        },
+        {
+          "gold": "coffee",
+          "pred": "fuel",
+          "count": 1
+        }
+      ]
+    }
+  }
+}

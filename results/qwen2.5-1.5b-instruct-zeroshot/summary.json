@@ -1,0 +1,243 @@
+{
+  "model": "mlx:Qwen2.5-1.5B-Instruct",
+  "splits": {
+    "test_seen": {
+      "n": 854,
+      "merchant_exact": 0.5491803278688525,
+      "merchant_fuzzy": 0.5807962529274004,
+      "category_acc": 0.47306791569086654,
+      "category_macro_f1": 0.5166912478187956,
+      "both": 0.3079625292740047,
+      "valid_json": 0.4613583138173302,
+      "latency_p50_ms": 585.6325835047755,
+      "latency_p95_ms": 694.281875010347,
+      "cost_per_1k_usd": null,
+      "both_by_noise": {
+        "abbreviation": 0.0526,
+        "clean": 0.5,
+        "location": 0.3024,
+        "mixed_case": 0.2762,
+        "no_spaces": 0.3205,
+        "phone": 0.2174,
+        "processor_prefix": 0.2474,
+        "ref_code": 0.3371,
+        "store_number": 0.3819,
+        "truncated": 0.3776,
+        "typo": 0.1475
+      },
+      "top_category_confusions": [
+        {
+          "gold": "software_saas",
+          "pred": "other",
+          "count": 51
+        },
+        {
+          "gold": "groceries",
+          "pred": "retail",
+          "count": 41
+        },
+        {
+          "gold": "coffee",
+          "pred": "restaurants",
+          "count": 35
+        },
+        {
+          "gold": "streaming_media",
+          "pred": "other",
+          "count": 24
+        },
+        {
+          "gold": "cloud_infra",
+          "pred": "other",
+          "count": 18
+        },
+        {
+          "gold": "food_delivery",
+          "pred": "restaurants",
+          "count": 17
+        },
+        {
+          "gold": "pharmacy_health",
+          "pred": "retail",
+          "count": 15
+        },
+        {
+          "gold": "advertising",
+          "pred": "other",
+          "count": 14
+        },
+        {
+          "gold": "fuel",
+          "pred": "transport",
+          "count": 12
+        },
+        {
+          "gold": "retail",
+          "pred": "other",
+          "count": 12
+        }
+      ]
+    },
+    "test_unseen": {
+      "n": 395,
+      "merchant_exact": 0.549367088607595,
+      "merchant_fuzzy": 0.589873417721519,
+      "category_acc": 0.4911392405063291,
+      "category_macro_f1": 0.4598694830716095,
+      "both": 0.3240506329113924,
+      "valid_json": 0.4607594936708861,
+      "latency_p50_ms": 586.3673340063542,
+      "latency_p95_ms": 699.8148749989923,
+      "cost_per_1k_usd": null,
+      "both_by_noise": {
+        "abbreviation": 0.1622,
+        "clean": 0.4815,
+        "location": 0.3198,
+        "mixed_case": 0.2632,
+        "no_spaces": 0.303,
+        "phone": 0.4146,
+        "processor_prefix": 0.3585,
+        "ref_code": 0.2868,
+        "store_number": 0.3226,
+        "truncated": 0.2895,
+        "typo": 0.3846
+      },
+      "top_category_confusions": [
+        {
+          "gold": "groceries",
+          "pred": "retail",
+          "count": 25
+        },
+        {
+          "gold": "software_saas",
+          "pred": "other",
+          "count": 21
+        },
+        {
+          "gold": "coffee",
+          "pred": "restaurants",
+          "count": 13
+        },
+        {
+          "gold": "office_supplies",
+          "pred": "retail",
+          "count": 13
+        },
+        {
+          "gold": "software_saas",
+          "pred": "telecom",
+          "count": 12
+        },
+        {
+          "gold": "streaming_media",
+          "pred": "ecommerce",
+          "count": 11
+        },
+        {
+          "gold": "advertising",
+          "pred": "other",
+          "count": 10
+        },
+        {
+          "gold": "food_delivery",
+          "pred": "ride_hailing",
+          "count": 9
+        },
+        {
+          "gold": "utilities",
+          "pred": "other",
+          "count": 7
+        },
+        {
+          "gold": "government",
+          "pred": "transport",
+          "count": 6
+        }
+      ]
+    },
+    "hard_cases": {
+      "n": 35,
+      "merchant_exact": 0.34285714285714286,
+      "merchant_fuzzy": 0.34285714285714286,
+      "category_acc": 0.6571428571428571,
+      "category_macro_f1": 0.6085714285714285,
+      "both": 0.2857142857142857,
+      "valid_json": 0.5142857142857142,
+      "latency_p50_ms": 624.6164580079494,
+      "latency_p95_ms": 744.1963339952054,
+      "cost_per_1k_usd": null,
+      "both_by_noise": {
+        "hard:Google product disambiguation": 0.0,
+        "hard:acronym brand": 1.0,
+        "hard:booking site vs hotel": 0.0,
+        "hard:brand word shared by several merchants": 1.0,
+        "hard:government fee": 0.0,
+        "hard:heavy abbreviation": 0.3333,
+        "hard:legacy brand name": 0.0,
+        "hard:legal name differs from brand": 0.0,
+        "hard:marketplace vs cloud": 0.5,
+        "hard:merchant hidden behind wallet": 0.0,
+        "hard:processor prefix": 1.0,
+        "hard:reference code noise": 1.0,
+        "hard:same brand, different category": 0.5,
+        "hard:store vs subscription": 0.0,
+        "hard:sub-brand": 0.0,
+        "hard:subscription vs marketplace": 0.0,
+        "hard:truncated subscription": 0.0,
+        "hard:vowel dropping": 0.0
+      },
+      "top_category_confusions": [
+        {
+          "gold": "streaming_media",
+          "pred": "other",
+          "count": 2
+        },
+        {
+          "gold": "food_delivery",
+          "pred": "ride_hailing",
+          "count": 1
+        },
+        {
+          "gold": "utilities",
+          "pred": "transport",
+          "count": 1
+        },
+        {
+          "gold": "streaming_media",
+          "pred": "ecommerce",
+          "count": 1
+        },
+        {
+          "gold": "groceries",
+          "pred": "retail",
+          "count": 1
+        },
+        {
+          "gold": "telecom",
+          "pred": "other",
+          "count": 1
+        },
+        {
+          "gold": "coffee",
+          "pred": "other",
+          "count": 1
+        },
+        {
+          "gold": "travel_booking",
+          "pred": "lodging",
+          "count": 1
+        },
+        {
+          "gold": "government",
+          "pred": "transport",
+          "count": 1
+        },
+        {
+          "gold": "food_delivery",
+          "pred": "retail",
+          "count": 1
+        }
+      ]
+    }
+  }
+}

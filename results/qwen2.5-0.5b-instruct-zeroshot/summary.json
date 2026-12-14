@@ -1,0 +1,243 @@
+{
+  "model": "mlx:Qwen2.5-0.5B-Instruct",
+  "splits": {
+    "test_seen": {
+      "n": 854,
+      "merchant_exact": 0.10187353629976581,
+      "merchant_fuzzy": 0.11124121779859485,
+      "category_acc": 0.02107728337236534,
+      "category_macro_f1": 0.02802081716107989,
+      "both": 0.00936768149882904,
+      "valid_json": 0.20491803278688525,
+      "latency_p50_ms": 134.91500049713068,
+      "latency_p95_ms": 202.7525840094313,
+      "cost_per_1k_usd": null,
+      "both_by_noise": {
+        "abbreviation": 0.0211,
+        "clean": 0.0,
+        "location": 0.0093,
+        "mixed_case": 0.0,
+        "no_spaces": 0.0128,
+        "phone": 0.0087,
+        "processor_prefix": 0.0103,
+        "ref_code": 0.0143,
+        "store_number": 0.0118,
+        "truncated": 0.0204,
+        "typo": 0.0164
+      },
+      "top_category_confusions": [
+        {
+          "gold": "software_saas",
+          "pred": "other",
+          "count": 82
+        },
+        {
+          "gold": "groceries",
+          "pred": "other",
+          "count": 48
+        },
+        {
+          "gold": "airlines",
+          "pred": "other",
+          "count": 45
+        },
+        {
+          "gold": "food_delivery",
+          "pred": "other",
+          "count": 42
+        },
+        {
+          "gold": "cloud_infra",
+          "pred": "other",
+          "count": 42
+        },
+        {
+          "gold": "streaming_media",
+          "pred": "other",
+          "count": 41
+        },
+        {
+          "gold": "lodging",
+          "pred": "other",
+          "count": 36
+        },
+        {
+          "gold": "restaurants",
+          "pred": "other",
+          "count": 34
+        },
+        {
+          "gold": "ecommerce",
+          "pred": "other",
+          "count": 34
+        },
+        {
+          "gold": "government",
+          "pred": "other",
+          "count": 32
+        }
+      ]
+    },
+    "test_unseen": {
+      "n": 395,
+      "merchant_exact": 0.08860759493670886,
+      "merchant_fuzzy": 0.10379746835443038,
+      "category_acc": 0.017721518987341773,
+      "category_macro_f1": 0.031845131153431544,
+      "both": 0.007594936708860759,
+      "valid_json": 0.1670886075949367,
+      "latency_p50_ms": 128.39408300351351,
+      "latency_p95_ms": 201.75095900776796,
+      "cost_per_1k_usd": null,
+      "both_by_noise": {
+        "abbreviation": 0.0,
+        "clean": 0.0,
+        "location": 0.004,
+        "mixed_case": 0.0,
+        "no_spaces": 0.0,
+        "phone": 0.0244,
+        "processor_prefix": 0.0,
+        "ref_code": 0.0,
+        "store_number": 0.0242,
+        "truncated": 0.0,
+        "typo": 0.0385
+      },
+      "top_category_confusions": [
+        {
+          "gold": "software_saas",
+          "pred": "other",
+          "count": 43
+        },
+        {
+          "gold": "groceries",
+          "pred": "other",
+          "count": 30
+        },
+        {
+          "gold": "cloud_infra",
+          "pred": "other",
+          "count": 26
+        },
+        {
+          "gold": "restaurants",
+          "pred": "other",
+          "count": 24
+        },
+        {
+          "gold": "airlines",
+          "pred": "other",
+          "count": 22
+        },
+        {
+          "gold": "food_delivery",
+          "pred": "other",
+          "count": 15
+        },
+        {
+          "gold": "lodging",
+          "pred": "other",
+          "count": 15
+        },
+        {
+          "gold": "advertising",
+          "pred": "other",
+          "count": 15
+        },
+        {
+          "gold": "government",
+          "pred": "other",
+          "count": 15
+        },
+        {
+          "gold": "transport",
+          "pred": "other",
+          "count": 14
+        }
+      ]
+    },
+    "hard_cases": {
+      "n": 35,
+      "merchant_exact": 0.02857142857142857,
+      "merchant_fuzzy": 0.02857142857142857,
+      "category_acc": 0.02857142857142857,
+      "category_macro_f1": 0.03333333333333333,
+      "both": 0.0,
+      "valid_json": 0.14285714285714285,
+      "latency_p50_ms": 115.11454099672846,
+      "latency_p95_ms": 183.20650000532623,
+      "cost_per_1k_usd": null,
+      "both_by_noise": {
+        "hard:Google product disambiguation": 0.0,
+        "hard:acronym brand": 0.0,
+        "hard:booking site vs hotel": 0.0,
+        "hard:brand word shared by several merchants": 0.0,
+        "hard:government fee": 0.0,
+        "hard:heavy abbreviation": 0.0,
+        "hard:legacy brand name": 0.0,
+        "hard:legal name differs from brand": 0.0,
+        "hard:marketplace vs cloud": 0.0,
+        "hard:merchant hidden behind wallet": 0.0,
+        "hard:processor prefix": 0.0,
+        "hard:reference code noise": 0.0,
+        "hard:same brand, different category": 0.0,
+        "hard:store vs subscription": 0.0,
+        "hard:sub-brand": 0.0,
+        "hard:subscription vs marketplace": 0.0,
+        "hard:truncated subscription": 0.0,
+        "hard:vowel dropping": 0.0
+      },
+      "top_category_confusions": [
+        {
+          "gold": "streaming_media",
+          "pred": "other",
+          "count": 4
+        },
+        {
+          "gold": "food_delivery",
+          "pred": "other",
+          "count": 3
+        },
+        {
+          "gold": "ride_hailing",
+          "pred": "other",
+          "count": 2
+        },
+        {
+          "gold": "cloud_infra",
+          "pred": "other",
+          "count": 2
+        },
+        {
+          "gold": "lodging",
+          "pred": "other",
+          "count": 2
+        },
+        {
+          "gold": "telecom",
+          "pred": "other",
+          "count": 2
+        },
+        {
+          "gold": "utilities",
+          "pred": "other",
+          "count": 2
+        },
+        {
+          "gold": "transport",
+          "pred": "other",
+          "count": 2
+        },
+        {
+          "gold": "advertising",
+          "pred": "other",
+          "count": 2
+        },
+        {
+          "gold": "ecommerce",
+          "pred": "other",
+          "count": 1
+        }
+      ]
+    }
+  }
+}

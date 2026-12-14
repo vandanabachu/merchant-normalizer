@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+data/*.jsonl
+data/sft/
+!data/hard_cases.jsonl
+adapters/
+models/
+build/
+results/*/*.errors.jsonl
+.env
+finetune.log
+experiments.log
+results/_archive_v1/
